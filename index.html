@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joy Ifeoluwa Oshoba | Virtual Assistant</title>
+    <meta name="description" content="Professional Virtual Assistant & Executive Support Specialist based in Nigeria.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <style>
+        .tail-container { font-family: system-ui, -apple-system, sans-serif; }
+    </style>
+</head>
+<body class="tail-container bg-gray-50 text-gray-800">
+
+    <!-- HEADER -->
+    <header class="sticky top-0 bg-white shadow-md z-50">
+        <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-blue-600">Joy Oshoba</h1>
+            
+            <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#home" class="hover:text-blue-600 transition">Home</a>
+                <a href="#about" class="hover:text-blue-600 transition">About</a>
+                <a href="#services" class="hover:text-blue-600 transition">Services</a>
+                <a href="#experience" class="hover:text-blue-600 transition">Experience</a>
+                <a href="#skills" class="hover:text-blue-600 transition">Skills</a>
+                <a href="#volunteer" class="hover:text-blue-600 transition">Volunteer</a>
+                <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+            </nav>
+
+            <button id="mobile-menu-button" class="md:hidden text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-6 py-6 flex flex-col space-y-4 text-center font-medium">
+                <a href="#home" class="py-2 hover:text-blue-600">Home</a>
+                <a href="#about" class="py-2 hover:text-blue-600">About</a>
+                <a href="#services" class="py-2 hover:text-blue-600">Services</a>
+                <a href="#experience" class="py-2 hover:text-blue-600">Experience</a>
+                <a href="#skills" class="py-2 hover:text-blue-600">Skills</a>
+                <a href="#volunteer" class="py-2 hover:text-blue-600">Volunteer</a>
+                <a href="#contact" class="py-2 hover:text-blue-600">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="min-h-screen hero-bg flex items-center text-white">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-5xl md:text-6xl font-bold leading-tight mb-6">
+                    I'm Joy Ifeoluwa Oshoba
+                </h2>
+                <p class="text-2xl mb-8 text-blue-100">Your Reliable Virtual Assistant & Executive Support Specialist</p>
+                <p class="text-lg mb-10 max-w-lg">
+                    Detailed, organized, and passionate about keeping businesses running smoothly.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#contact" class="btn-primary">Let's Work Together</a>
+                    <a href="resume.pdf" target="_blank" 
+                       class="border border-white text-white px-8 py-3 rounded-full font-medium hover:bg-white hover:text-gray-900 transition">
+                        Download Resume
+                    </a>
+                </div>
+            </div>
+            <div class="flex justify-center">
+                <div class="w-80 h-80 rounded-3xl overflow-hidden border-8 border-white shadow-2xl">
+                    <!-- Replace with your photo -->
+                    <img src="assets/images/profile.jpg" alt="Joy Ifeoluwa Oshoba" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="section-title text-4xl font-bold mb-8">About Me</h2>
+            <p class="text-lg leading-relaxed max-w-3xl">
+                I'm a detailed and highly organized Virtual Assistant who loves keeping things running smoothly. 
+                Whether it's managing schedules, handling emails, or taking care of administrative tasks, I thrive on 
+                making life easier for my clients. Multitasking is second nature to me, and I bring strong skills in 
+                data entry, research, AI tools, and project coordination.
+            </p>
+            <p class="text-lg leading-relaxed mt-6 max-w-3xl">
+                My focus is on improving efficiency, maintaining confidentiality, and providing reliable support that 
+                helps clients stay organized and focused on what matters most.
+            </p>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="section-title text-4xl font-bold text-center mb-12">Services I Offer</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="service-card bg-white p-8 rounded-2xl shadow-sm">
+                    <i class="fas fa-calendar-alt text-4xl text-blue-600 mb-4"></i>
+                    <h3 class="font-semibold text-xl mb-3">Executive Assistance</h3>
+                    <p class="text-gray-600">Calendar management, scheduling across time zones, and inbox management.</p>
+                </div>
+                <div class="service-card bg-white p-8 rounded-2xl shadow-sm">
+                    <i class="fas fa-headset text-4xl text-blue-600 mb-4"></i>
+                    <h3 class="font-semibold text-xl mb-3">Customer Support</h3>
+                    <p class="text-gray-600">Professional client communication, issue resolution, and relationship management.</p>
+                </div>
+                <div class="service-card bg-white p-8 rounded-2xl shadow-sm">
+                    <i class="fas fa-tasks text-4xl text-blue-600 mb-4"></i>
+                    <h3 class="font-semibold text-xl mb-3">Project Coordination</h3>
+                    <p class="text-gray-600">Workflow organization, task tracking, and process improvement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="section-title text-4xl font-bold mb-12">Work Experience</h2>
+            
+            <div class="space-y-12">
+                <div class="experience-card border-l-4 border-blue-600 pl-8">
+                    <div class="flex justify-between">
+                        <h3 class="font-semibold text-xl">Executive Virtual Assistant (Freelance)</h3>
+                        <span class="text-gray-500">Oct 2025 – Present</span>
+                    </div>
+                    <p class="text-blue-600 font-medium">Remote</p>
+                    <ul class="mt-4 space-y-2 text-gray-600 list-disc pl-5">
+                        <li>Managing inboxes, calendars, and client communications</li>
+                        <li>Coordinating schedules across time zones</li>
+                        <li>Implementing tracking systems to improve workflow</li>
+                    </ul>
+                </div>
+
+                <div class="experience-card border-l-4 border-blue-600 pl-8">
+                    <div class="flex justify-between">
+                        <h3 class="font-semibold text-xl">Customer Service Representative (Freelance)</h3>
+                        <span class="text-gray-500">Oct 2025 – Present</span>
+                    </div>
+                    <p class="text-blue-600 font-medium">Remote</p>
+                    <ul class="mt-4 space-y-2 text-gray-600 list-disc pl-5">
+                        <li>Handling high-volume inquiries and resolving issues promptly</li>
+                        <li>Creating structured customer journeys</li>
+                    </ul>
+                </div>
+
+                <div class="experience-card border-l-4 border-blue-600 pl-8">
+                    <div class="flex justify-between">
+                        <h3 class="font-semibold text-xl">Administrative Assistant</h3>
+                        <span class="text-gray-500">Oct 2023 – Sep 2025</span>
+                    </div>
+                    <p class="text-blue-600 font-medium">Playmode – Music Marketing Company</p>
+                    <ul class="mt-4 space-y-2 text-gray-600 list-disc pl-5">
+                        <li>Supported founder with daily operations and campaign coordination</li>
+                        <li>Created centralized tracking systems</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="section-title text-4xl font-bold mb-12">Skills</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div>
+                    <h3 class="font-semibold mb-4 text-lg">Administrative &amp; Executive Support</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>✓ Calendar &amp; Schedule Management</li>
+                        <li>✓ Email &amp; Inbox Management</li>
+                        <li>✓ Task Prioritization &amp; Project Coordination</li>
+                        <li>✓ Workflow Organization</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold mb-4 text-lg">Customer Support</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>✓ Client Communication</li>
+                        <li>✓ Issue Resolution</li>
+                        <li>✓ Professional Call Handling</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold mb-4 text-lg">Tools &amp; Technology</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>✓ Microsoft Office Suite</li>
+                        <li>✓ Google Workspace</li>
+                        <li>✓ Trello, Asana, ClickUp</li>
+                        <li>✓ ChatGPT &amp; AI Tools</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VOLUNTEER -->
+    <section id="volunteer" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="section-title text-4xl font-bold mb-12">Volunteer Experience</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <h3 class="font-semibold">Secretary – Ms Asoebi Feeding Outreach</h3>
+                    <p class="text-blue-600 text-sm">November 2023</p>
+                    <p class="mt-3">Provided administrative support for a large-scale outreach program distributing food to over 5,000 people across Nigeria.</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <h3 class="font-semibold">Course Coordinator – Technest Community</h3>
+                    <p class="text-blue-600 text-sm">December 2024 – Present</p>
+                    <p class="mt-3">Coordinate learning roadmaps, track student progress, and support mentors and participants.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">Get In Touch</h2>
+            <div class="max-w-2xl mx-auto">
+                <form id="contact-form" class="space-y-6">
+                    <input type="text" id="name" placeholder="Your Name" required
+                           class="w-full px-6 py-4 rounded-xl bg-gray-800 border border-gray-700 focus:outline-none focus:border-blue-500">
+                    <input type="email" id="email" placeholder="Your Email" required
+                           class="w-full px-6 py-4 rounded-xl bg-gray-800 border border-gray-700 focus:outline-none focus:border-blue-500">
+                    <textarea id="message" rows="6" placeholder="Your Message" required
+                              class="w-full px-6 py-4 rounded-xl bg-gray-800 border border-gray-700 focus:outline-none focus:border-blue-500"></textarea>
+                    <button type="submit" 
+                            class="w-full bg-blue-600 hover:bg-blue-700 py-4 rounded-xl font-semibold text-lg transition">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+            
+            <div class="text-center mt-12">
+                <p class="text-gray-400">📧 ifeoluwarubyoshoba@gmail.com</p>
+                <p class="text-gray-400">📞 +234 901 921 9402</p>
+                <a href="https://linkedin.com" target="_blank" class="text-blue-400 hover:text-blue-300 mt-4 inline-block">
+                    <i class="fab fa-linkedin text-2xl"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black text-gray-400 py-10 text-center">
+        <p>&copy; 2026 Joy Ifeoluwa Oshoba. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
